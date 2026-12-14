@@ -109,6 +109,7 @@
 - [Helius](https://www.helius.dev/) - Solana RPC infrastructure and enhanced APIs (DAS API for NFTs/compression) for developers.
 - [Triton One](https://triton.one/) - High-performance RPC, validator, and historical data infrastructure for Solana.
 - [Yellowstone gRPC](https://github.com/rpcpool/yellowstone-grpc) - Triton's "Dragon's Mouth" gRPC streaming service for high-performance, low-latency Solana data feeds; the standard most Solana indexers are built on.
+- [Holosol](https://holosol.xyz/) - Keyless pay-per-call Solana RPC, WSS and Yellowstone-compatible gRPC (plus 13 EVM chains), paid per request in USDC over x402 v2, with an MCP server for AI agents.
 
 ## Explorers & Analytics
 
